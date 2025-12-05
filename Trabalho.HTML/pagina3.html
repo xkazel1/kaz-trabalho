@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Computação em Nuvem</title>
+<style>
+  body {
+    margin: 0;
+    background: #e5e7eb;
+    font-family: Arial, sans-serif;
+    color: #222;
+  }
+
+  header {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+    color: #fff;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  header h1 {
+    font-size: 46px;
+    margin: 0;
+  }
+
+  header p {
+    margin-top: 15px;
+    font-size: 18px;
+  }
+
+  .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    padding: 40px;
+  }
+
+  .card {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    transition: 0.3s;
+  }
+
+  .card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  }
+
+  .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    animation: fadeIn 1s ease forwards;
+    opacity: 0;
+  }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .info-btn {
+    margin-top: 12px;
+    padding: 10px 16px;
+    background: #4f46e5;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+  }
+
+  .info-btn:hover { background: #3b34c8; }
+
+  .info-box {
+    display: none;
+    margin-top: 12px;
+    background: #efefef;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Computação em Nuvem</h1>
+  <p>Armazenamento, processamento e serviços inteligentes acessíveis de qualquer lugar.</p>
+</header>
+
+<section class="container">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475" alt="Nuvem">
+    <h3>O que é Computação em Nuvem?</h3>
+    <p>Serviços de TI hospedados na internet, como armazenamento, servidores e bancos de dados.</p>
+    <button class="info-btn" onclick="toggleInfo('c1')">Ver mais</button>
+    <div class="info-box" id="c1">A nuvem permite que empresas e usuários acessem recursos sob demanda, pagando apenas pelo que usam.</div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1581091215367-59ab6b4b3c1e" alt="Serviços">
+    <h3>Tipos de Serviços</h3>
+    <p>Diferentes modelos atendendo diversas necessidades corporativas e pessoais.</p>
+    <button class="info-btn" onclick="toggleInfo('c2')">Ver mais</button>
+    <div class="info-box" id="c2">IaaS, PaaS e SaaS permitem flexibilidade desde infraestrutura até aplicativos completos.</div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" alt="Escalabilidade">
+    <h3>Escalabilidade</h3>
+    <p>Recursos sob demanda que crescem ou diminuem conforme a necessidade.</p>
+    <button class="info-btn" onclick="toggleInfo('c3')">Ver mais</button>
+    <div class="info-box" id="c3">Empresas gastam menos com hardware físico e otimizam custos com expansão instantânea.</div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d" alt="Segurança">
+    <h3>Segurança</h3>
+    <p>Proteção avançada para dados sensíveis e acesso seguro.</p>
+    <button class="info-btn" onclick="toggleInfo('c4')">Ver mais</button>
+    <div class="info-box" id="c4">Criptografia, backups automáticos e autenticação multifator garantem confiabilidade.</div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1584270354949-1f6c6a7b3f59" alt="Armazenamento">
+    <h3>Armazenamento Ilimitado</h3>
+    <p>Guarde arquivos, sistemas e backups sem precisar de HDs físicos.</p>
+    <button class="info-btn" onclick="toggleInfo('c5')">Ver mais</button>
+    <div class="info-box" id="c5">Sistemas como AWS S3, Google Cloud Storage e Azure Blob oferecem alta disponibilidade.</div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3" alt="Acessibilidade">
+    <h3>Acessível de Qualquer Lugar</h3>
+    <p>Use seus dados e serviços de qualquer dispositivo conectado.</p>
+    <button class="info-btn" onclick="toggleInfo('c6')">Ver mais</button>
+    <div class="info-box" id="c6">A nuvem permite trabalho remoto, colaboração e integração total entre dispositivos.</div>
+  </div>
+
+</section>
+
+<script>
+function toggleInfo(id) {
+  const box = document.getElementById(id);
+  box.style.display = box.style.display === "block" ? "none" : "block";
+}
+</script>
+
+</body>
+</html>

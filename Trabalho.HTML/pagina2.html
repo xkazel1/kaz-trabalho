@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Internet das Coisas (IoT) — Página Completa</title>
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #bfbfbf; /* fundo cinza pedido */
+    color: #222;
+  }
+
+  header {
+    background: linear-gradient(135deg, #4a4eff, #6a7bff);
+    color: #fff;
+    text-align: center;
+    padding: 55px 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  }
+
+  header h1 {
+    font-size: 45px;
+    margin: 0;
+  }
+
+  header p {
+    margin-top: 15px;
+    font-size: 19px;
+  }
+
+  nav {
+    background: #fff;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.15);
+  }
+
+  nav button {
+    padding: 10px 16px;
+    border: none;
+    background: #4a4eff;
+    color: #fff;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+  }
+
+  nav button:hover {
+    background: #333bff;
+  }
+
+  .section {
+    padding: 50px 30px;
+    max-width: 1200px;
+    margin: auto;
+  }
+
+  .section h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+  }
+
+  .card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    transition: .3s;
+  }
+
+  .card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+  }
+
+  .card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+  }
+
+  .info-btn {
+    margin-top: 12px;
+    padding: 10px 16px;
+    background: #4a4eff;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .3s;
+  }
+
+  .info-btn:hover { background: #333bff; }
+
+  .info-box {
+    display: none;
+    margin-top: 12px;
+    background: #efefef;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+  }
+
+  footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background: #4a4eff;
+    color: #fff;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Internet das Coisas (IoT)</h1>
+  <p>Uma rede de dispositivos inteligentes conectados ao mundo.</p>
+</header>
+
+<nav>
+  <button onclick="scrollToSec('intro')">Introdução</button>
+  <button onclick="scrollToSec('aplicacoes')">Aplicações</button>
+  <button onclick="scrollToSec('beneficios')">Benefícios</button>
+  <button onclick="scrollToSec('desafios')">Desafios</button>
+</nav>
+
+<!-- INTRODUÇÃO -->
+<section class="section" id="intro">
+  <h2>O que é IoT?</h2>
+  <p style="font-size:18px; text-align:center; max-width:900px; margin:auto;">
+    A Internet das Coisas é o conceito de conectar objetos físicos à internet, permitindo que eles enviem, recebam e processem dados automaticamente.
+  </p>
+</section>
+
+<!-- APLICAÇÕES -->
+<section class="section" id="aplicacoes">
+  <h2>Aplicações da IoT</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1584270354949-1f6c6a7b3f59" alt="Casa inteligente">
+      <h3>Casas Inteligentes</h3>
+      <p>Automatização de luzes, câmeras e eletrodomésticos.</p>
+      <button class="info-btn" onclick="toggleInfo('c1')">Mais detalhes</button>
+      <div class="info-box" id="c1">Assistentes virtuais, segurança automatizada e economia de energia.</div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1486304873000-235643847519" alt="Cidade inteligente">
+      <h3>Cidades Inteligentes</h3>
+      <p>Tecnologia para melhorar mobilidade e segurança urbana.</p>
+      <button class="info-btn" onclick="toggleInfo('c2')">Mais detalhes</button>
+      <div class="info-box" id="c2">Sensores ambientais, iluminação inteligente, controle de tráfego.</div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1581092334707-50ff3c04f05b" alt="Indústria 4.0">
+      <h3>Indústria 4.0</h3>
+      <p>Fábricas conectadas que operam com automação avançada.</p>
+      <button class="info-btn" onclick="toggleInfo('c3')">Mais detalhes</button>
+      <div class="info-box" id="c3">Monitoramento em tempo real, redução de falhas e produtividade maior.</div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1516571137133-1be29e38a48d" alt="Saúde IoT">
+      <h3>Saúde Conectada</h3>
+      <p>Monitoramento remoto de pacientes e dispositivos inteligentes.</p>
+      <button class="info-btn" onclick="toggleInfo('c4')">Mais detalhes</button>
+      <div class="info-box" id="c4">Relógios inteligentes, sensores cardíacos e acompanhamento contínuo.</div>
+    </div>
+
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="section" id="beneficios">
+  <h2>Benefícios da IoT</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Automação</h3>
+      <p>Processos autônomos, reduzindo trabalho manual.</p>
+    </div>
+    <div class="card">
+      <h3>Segurança</h3>
+      <p>Monitoramento inteligente e alertas automáticos.</p>
+    </div>
+    <div class="card">
+      <h3>Eficiência</h3>
+      <p>Uso inteligente de energia e recursos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DESAFIOS -->
+<section class="section" id="desafios">
+  <h2>Desafios da IoT</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Segurança de Dados</h3>
+      <p>Proteção contra invasões e ataques digitais.</p>
+    </div>
+    <div class="card">
+      <h3>Privacidade</h3>
+      <p>Coleta constante de dados pessoais.</p>
+    </div>
+    <div class="card">
+      <h3>Custo de Implementação</h3>
+      <p>Infraestrutura tecnológica avançada.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2025 — Página IoT criada para estudos.
+</footer>
+
+<script>
+function toggleInfo(id) {
+  const box = document.getElementById(id);
+  box.style.display = box.style.display === "block" ? "none" : "block";
+}
+
+function scrollToSec(id) {
+  document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
